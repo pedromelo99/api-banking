@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+banco_dados.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Documentação (exceto README)
+INSTALACAO.md
+CONCEITOS_POO.md
+CHECKLIST.md
+EXEMPLOS_REQUISICOES.md
+ESTRUTURA.md
